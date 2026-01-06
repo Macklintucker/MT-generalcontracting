@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MT General Contracting</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background-color: #1f2933;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      border-bottom: 3px solid #1f2933;
+      padding-bottom: 10px;
+    }
+    .services, .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    form {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    input, textarea, button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    button {
+      background-color: #1f2933;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+    button:hover {
+      background-color: #374151;
+    }
+    footer {
+      background-color: #1f2933;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>MT General Contracting</h1>
+  <p>Small Home Repairs & Custom Builds</p>
+</header>
+
+<section>
+  <h2>About Us</h2>
+  <p>
+    MT General Contracting provides reliable and affordable home repair and small build services. 
+    We focus on quality workmanship, honest pricing, and customer satisfaction.
+  </p>
+</section>
+
+<section>
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">Drywall repair & patching</div>
+    <div class="card">Decks & small builds</div>
+    <div class="card">Flooring & trim work</div>
+    <div class="card">General home repairs</div>
+  </div>
+</section>
+
+<section>
+  <h2>Project Photos</h2>
+  <div class="gallery">
+    <img src="download (3).jpeg" alt="Flooring Project">
+    <img src="images (2).jpeg" alt="Outdoor Build Project">
+    <img src="download (2).jpeg" alt="Deck Project">
+  </div>
+</section>
+
+<section>
+  <h2>Request a Quote</h2>
+  <p>Upload photos of the work you want done and we will provide you with a quote.</p>
+
+  <form action="#" method="post" enctype="multipart/form-data">
+    <label for="name">Your Name</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Your Email</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="details">Project Details</label>
+    <textarea id="details" name="details" rows="4" required></textarea>
+
+    <label for="photos">Upload Photos</label>
+    <input type="file" id="photos" name="photos" multiple accept="image/*">
+
+    <button type="submit">Submit for Quote</button>
+  </form>
+</section>
+
+<footer>
+  <p>Contact: <a href="mailto:macklintucker@gmail.com" style="color:white;">macklintucker@gmail.com</a></p>
+  <p>&copy; 2026 MT General Contracting</p>
+</footer>
+
+</body>
+</html>
